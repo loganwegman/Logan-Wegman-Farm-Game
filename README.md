@@ -11,18 +11,18 @@ To open/close inventory click on the backpack in the top left corner
 To toggle fast forward click the arrows in the bottom right
 
 ## Game Features
-Mouse Master(+2)
-Keyboard King(+2)
-Sound Blaster(+2)
-Healthy Eater(+4)
-Looking Weak(+4)
-Helping Hand(+2)
-Textual(+2)
-Shifting Screens(+2)
-Tick Tock(+2)
-The Walls Are Hard(+4)
-Muzak(+2)
-Great Graphics(+3)
-Money System (+2)
-Dynamic Environment (+2)
-Item Shop (+1)
+Mouse Master(+2) /n
+Keyboard King(+2) /n
+Sound Blaster(+2) /n
+Healthy Eater(+4) /n
+Looking Weak(+4)/n
+Helping Hand(+2)/n
+Textual(+2)/n
+Shifting Screens(+2)/n
+Tick Tock(+2)/n
+The Walls Are Hard(+4)/n
+Muzak(+2)/n
+Great Graphics(+3)/n
+Money System (+2)/n
+Dynamic Environment (+2)/n
+Item Shop (+1)/n
